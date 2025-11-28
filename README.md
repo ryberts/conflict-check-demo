@@ -61,7 +61,7 @@
 
 ## Live Demo
 
-[![Open in GitHub Codespaces](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://coi.streamlit.app/)
+[![Open in GitHub Codespaces](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://conflictcheck.streamlit.app/)
 
 
 ## Features

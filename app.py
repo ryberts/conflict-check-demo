@@ -99,7 +99,7 @@ if 'search_history' not in st.session_state:
 
 # Sidebar navigation
 with st.sidebar:
-    st.image("https://via.placeholder.com/150x50/1f77b4/ffffff?text=ConflictCheck", use_container_width=True)
+    st.image("https://i.imgur.com/hsxbQaf.jpeg", use_container_width=True)
     st.markdown("---")
     
     page = st.radio(
